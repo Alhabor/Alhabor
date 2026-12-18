@@ -1,6 +1,6 @@
 # 艾哈博Alhabor
 
-**NYU Shanghai & Stern** · M.S. Candidate in Data Analytics & Business Computing · Shanghai
+**NYU Stern** · M.S. Candidate in Data Analytics & Business Computing · Shanghai
 
 > 我搭建生产级数据管线与经营看板，也把 AI / Multi-Agent 能力做成真正可用的产品。  
 > *I build production data pipelines & BI systems, and ship practical AI & Multi-Agent products.*
