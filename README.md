@@ -5,19 +5,19 @@
 > 我搭建生产级数据管线与经营看板，也把 AI / Multi-Agent 能力做成真正可用的产品。  
 > *I build production data pipelines & BI systems, and ship practical AI & Multi-Agent products.*
 
-[🌐 作品集 alhabor.com](https://alhabor.com)（[English](https://alhabor.com/en/)） · [🎮 在线作品：海风小鱼屋](https://fish.alhabor.com) · [📊 交互课件：Agent 协作实战](https://deck.alhabor.com) · [✉️ 联系我](https://alhabor.com/contact/)
+[🌐 alhabor.com](https://alhabor.com) ([EN](https://alhabor.com/en/)) · [🎮 海风小鱼屋](https://fish.alhabor.com) · [📊 Agent 协作课件](https://deck.alhabor.com) · [✉️ 联系我](https://alhabor.com/contact/)
 
 ---
 
 ## 精选开源项目 · Featured Open Source
 
-| 项目 / Repo | 简介 / What it does | 技术关键词 / Stack |
+| 项目 | 核心内容 / What it does | 技术栈 |
 | --- | --- | --- |
-| [**agy-codex**](https://github.com/Alhabor/agy-codex) | 多 Agent 编排工具：将 OpenAI Codex 接入 Antigravity 作为受限沙盒下的后台工程与对抗审阅协作者（多语文档、跨平台 CI、MIT） | `Node.js` `Multi-Agent` `CLI` `Sandbox` |
-| [**resume-toolkit**](https://github.com/Alhabor/resume-toolkit) | 本地优先中英双语简历工作流：结构化 JSON Resume、Typst 排版、自动化版面/字段质检与可复用 Agent Skill | `Typst` `JSON Resume` `Node.js` `Agent Skill` |
-| [**buddy-ielts-setup**](https://github.com/Alhabor/buddy-ielts-setup) | 面向 WorkBuddy 与腾讯文档生态的雅思备考 Agent Skill，支持本地工作区初始化、个性化计划与边界可控的云端协同 | `JavaScript` `Agent Skill` `Workflow` |
+| [**agy-codex**](https://github.com/Alhabor/agy-codex) | 多 Agent 编排工具：将 OpenAI Codex 接入 Antigravity 作为受限沙盒下的后台工程与对抗审阅协作者（多语文档、跨平台 CI、MIT） | `Node.js` `Multi-Agent` `CLI` |
+| [**resume-toolkit**](https://github.com/Alhabor/resume-toolkit) | 本地优先中英双语简历工作流：结构化 JSON Resume、Typst 排版、自动化版面/字段质检与可复用 Agent Skill | `Typst` `Node.js` `Agent Skill` |
+| [**buddy-ielts-setup**](https://github.com/Alhabor/buddy-ielts-setup) | 面向 WorkBuddy 与腾讯文档生态的雅思备考 Agent Skill，支持本地工作区初始化、个性化计划与边界可控的云端协同 | `JavaScript` `Agent Skill` |
 | [**mac-steam-play**](https://github.com/Alhabor/mac-steam-play) | 基于 Sikarugir / Wine 的实验性 Agent Skill，帮助本机 Agent 在 macOS 上诊断、准备并启动 Windows Steam 游戏 | `Python` `macOS` `Agent Skill` |
-| [**shanghai-housing-atlas**](https://github.com/Alhabor/shanghai-housing-atlas) | 上海通勤与租房空间研究交互图谱，整合多源公开数据对比站点通勤、租赁市场与微观房源样本（[在线体验 ↗](https://alhabor.com/projects/shanghai-housing/)） | `Leaflet` `Spatial Analytics` `HTML/JS` |
+| [**shanghai-housing-atlas**](https://github.com/Alhabor/shanghai-housing-atlas) | 上海通勤与租房空间研究交互图谱，整合多源公开数据对比站点通勤、租赁市场与微观房源样本（[在线体验 ↗](https://alhabor.com/projects/shanghai-housing/)） | `Leaflet` `Spatial Data` |
 
 ---
 
@@ -41,7 +41,7 @@
 
 ## 研究与课程项目 · Research & Coursework
 
-| 项目 / Repo | 简介 / Summary | 演示 / Demo |
+| 项目 | 简介 / Summary | 演示 |
 | --- | --- | --- |
 | [**financial-filing-extraction**](https://github.com/Alhabor/financial-filing-extraction) | NYU *AI in Finance*：10-K 风险因素抽取、多模型评测与原文证据追溯原型 | [在线汇报 ↗](https://alhabor.com/show/2026/financial-filing-extraction/) |
 | [**voltstream-final-project**](https://github.com/Alhabor/voltstream-final-project) | NYU *Applied Generative AI*：异构电动车充电数据规范化、校验与不确定性升级原型 | [在线汇报 ↗](https://alhabor.com/show/2026/voltstream/) |
@@ -51,7 +51,7 @@
 
 ## 核心技术栈 · Core Stack
 
-| 方向 / Area | 工具与能力 / Tools & Capabilities |
+| 方向 | 工具与能力 / Tools & Capabilities |
 | --- | --- |
 | **Data & Analytics** | Python (Pandas, scikit-learn) · SQL (PostgreSQL, SQLite, SQL Server) · Causal Inference · BI Modeling · Data Visualization |
 | **AI & Multi-Agent** | Multi-Agent Orchestration · Agent Skills / MCP / CLI · LLM Evaluation · Multimodal Workflows (Image / TTS / ASR) |
