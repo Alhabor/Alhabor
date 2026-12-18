@@ -1,4 +1,4 @@
-# 郑皓与 · Haoyu Zheng (`@Alhabor`)
+# 艾哈博Alhabor
 
 **NYU Shanghai & Stern** · M.S. Candidate in Data Analytics & Business Computing · Shanghai
 
